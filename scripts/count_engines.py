@@ -38,6 +38,7 @@ ENGINE_DESC_KEYWORDS = {
     "TIC-80": ["tic-80", "tic80"],
     "SFML": ["sfml"],
     "Phaser": ["phaser", "phaser-engine", "phaserengine"],
+    "Scratch": ["scratch"],
 }
 
 # nazwy topics (tagów) na GitHubie sprawdzane osobno, bo mają swoją konwencję
@@ -59,6 +60,7 @@ ENGINE_TOPIC_KEYWORDS = {
     "TIC-80": ["tic-80", "tic80"],
     "SFML": ["sfml", "sfml-graphics"],
     "Phaser": ["phaser", "phaser-3", "phaser3", "phaserjs", "phaser-engine"],
+    "Scratch": ["scratch", "scratch-engine"],
 }
 
 engine_counts = {}
