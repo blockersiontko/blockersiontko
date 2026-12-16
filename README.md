@@ -60,14 +60,6 @@ Ren'Py    █░░░░░░░░░░░░░░░░░░░░░░�
 
 <div align="center">
 
-<br>
-
-[![GitHub Profile Score](https://img.shields.io/badge/GitHub_Score-30%2F100-red?style=for-the-badge&logo=github)](https://gitalyze.dev?user=blockersiontko)
-
-</div>
-
-<div align="center">
-
 ## STACK
 
 <p>
@@ -92,7 +84,6 @@ Ren'Py    █░░░░░░░░░░░░░░░░░░░░░░�
 ## STATS
 
 <p>
-<img src="https://github-stats-extended.vercel.app/api?username=blockersiontko&show_icons=true&disable_animations=true&theme=algolia&cache_seconds=21600" height="175"/>
 <img src="profile/top-langs.svg" height="175"/>
 </p>
 
